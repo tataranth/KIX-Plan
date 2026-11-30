@@ -47,10 +47,10 @@
 
 | วัน | เส้นทางหลัก | อาหาร/ชา | งบรถสาธารณะต่อคน |
 | :--- | :--- | :--- | ---: |
-| **Day 1 — อ. 1 ธ.ค.** | KIX → ฝากกระเป๋า → กินใกล้สถานี → เช็คอิน 15:00 / นอนพัก → Gion หัวค่ำตามแรง | กลางวัน Katsugyu หน้าสถานี (สำรอง Sushi no Musashi); Kappa Sushi ที่ Pontocho เป็นตัวเลือก | **3,200 เยน** |
-| **Day 2 — พ. 2 ธ.ค.** | Fushimi Inari เช้ามืด → Kiyomizu → Asahido / ถนนเก่า → พักที่โรงแรม → Suirokaku → Eikando รอบค่ำ | กลางวัน Hisago (โอยาโกะดง) / เย็น Sushi no Musashi Sanjo หรือ Katsukura Sanjo หรือ Chojiro ที่สถานี | **1,800 เยน** |
-| **Day 3 — พฤ. 3 ธ.ค.** | Arashiyama → Randen เปลี่ยนที่ Katabiranotsuji → Kinkakuji → Shimogamo ช่วงสั้น (งดได้) | กลางวัน Taisho HANANA, ของหวาน % ARABICA หรือ Bread, Espresso & Arashiyama Garden ตามแรง; เย็น Sushi no Musashi ที่สถานี | **1,500 เยน** |
-| **Day 4 — ศ. 4 ธ.ค.** | Kyoto → Nara: Todaiji + Kasuga + กวาง → Uji: Byodoin + CHAZUNA → Kyoto | กลางวันที่ Nara / CHAZUNA 14:45 (จองแล้ว) / เย็น Chojiro Sushi ที่สถานี | **2,000 เยน** |
+| **Day 1 — อ. 1 ธ.ค.** | KIX → ฝากกระเป๋า → กินใกล้สถานี → เช็คอิน 15:00 / นอนพัก → Gion หัวค่ำตามแรง | กลางวัน Katsugyu หน้าสถานี (สำรอง Sushi no Musashi); เย็น Kappa Sushi ที่ Pontocho | **3,200 เยน** |
+| **Day 2 — พ. 2 ธ.ค.** | Fushimi Inari เช้ามืด → Kiyomizu → Asahido / ถนนเก่า → พักที่โรงแรม → Suirokaku → Eikando รอบค่ำ | กลางวัน Hisago (โอยาโกะดง) / เย็น Katsukura Sanjo (สำรอง Katsukura สาขาสถานี) | **1,800 เยน** |
+| **Day 3 — พฤ. 3 ธ.ค.** | Arashiyama → Randen เปลี่ยนที่ Katabiranotsuji → Kinkakuji → Shimogamo ช่วงสั้น (งดได้) | กลางวัน Taisho HANANA, ของหวาน % ARABICA หรือ Bread, Espresso & Arashiyama Garden ตามแรง; เย็น Chojiro Sushi ที่สถานี | **1,500 เยน** |
+| **Day 4 — ศ. 4 ธ.ค.** | Kyoto → Nara: Todaiji + Kasuga + กวาง → Uji: Byodoin + CHAZUNA → Kyoto | กลางวันที่ Nara / CHAZUNA 14:45 (จองแล้ว) / เย็น Ichiba Koji ที่ Isetan | **2,000 เยน** |
 | **Day 5 — ส. 5 ธ.ค.** | Kuromon → Osaka Castle → Osaka Aquarium Kaiyukan → Dotonbori → Kyoto | มื้อเช้าควบกลางวันที่ตลาด Kuromon / ของว่างแถว Tempozan / Takoyaki หรือ Okonomiyaki เย็น | **2,500 เยน** |
 | **Day 6 — อา. 6 ธ.ค.** | ตื่นสาย เช็คเอาท์ → Nishiki สั้น ๆ → Isetan ของฝาก → รับกระเป๋า → Haruka → KIX T2 เป้าหมาย 16:00 | ชิม/มื้อกลางวันสั้นที่ Nishiki; ขนม/ชาที่ Isetan; ร้านรอบสถานีเป็นสำรอง | **3,200 เยน** |
 | **รวมงบตั้งไว้** | รวมเงินเผื่อรถสาธารณะ ไม่รวมแท็กซี่ | | **14,200 เยน** |
@@ -69,7 +69,11 @@
 - **15:00–17:30:** เช็คอิน อาบน้ำ และนอนพักเป็นช่วงหลักของวันนี้ ตั้งปลุกแล้วประเมินแรงอีกครั้ง ตื่นช้ากว่านี้ได้โดยลดช่วงเที่ยวเย็น
 - **17:30–18:15:** ถ้ามีแรงค่อยเดินทางไป [Gion](https://www.google.com/maps/search/?api=1&query=Gion+Kyoto) เผื่อรถและเดิน ถ้ายังเพลียให้อยู่รอบ Kyoto Station ได้เลย
 - **18:15–19:00:** เดิน Gion / ริมแม่น้ำ Kamo ระยะสั้น เลือกแค่หนึ่งย่าน ไม่เดินขึ้น Kiyomizu หรือถนนเนินคืนนี้ เดินเฉพาะพื้นที่ที่อนุญาต เคารพป้ายห้ามเข้า/ห้ามถ่ายภาพ แวะ Gion Tsujiri เฉพาะเมื่อยังเปิดและคิวสั้น
-- **19:00–20:00:** มื้อเย็นใกล้จุดที่อยู่ ถ้ายังไหวค่อยข้ามไป Pontocho และเลือก [Kappa Sushi](https://www.google.com/maps/search/?api=1&query=Pontocho+Kappa+Sushi) ตามเวลาเปิด/คิว งบอาหาร 2,500–4,000 เยน ไม่จองมื้อที่ยกเลิกยากในคืนแรก
+- **19:00–20:00:** มื้อเย็นร้านหลัก [Kappa Sushi (かっぱ寿司)](https://www.google.com/maps/search/?api=1&query=Pontocho+Kappa+Sushi) ร้านซูชิเล็กใน Pontocho มื้อเย็น 17:00–23:00 สั่งรอบสุดท้าย 22:30 เปิดทุกวัน โทร 075-213-4777 งบอาหาร 2,500–4,000 เยน ไม่จองมื้อที่ยกเลิกยากในคืนแรก
+  - คิวยาวหรือเต็มให้เลือกร้านในโซนเดียวกัน: Iroha Karuta Kiyamachi (いろはかるた 木屋町本店) obanzai/ยากิโทริ/คามะเมชิ 17:00–24:00 งบราว 3,000 เยน มีเมนูอังกฤษ
+  - Kyoka Kiyomizu Kiyamachi (京家 きよみず 木屋町) obanzai 16:00–22:30 หยุดจันทร์
+  - Tanpopo (京.居酒家 たんぽぽ) อิซากายะ obanzai ใน Pontocho เปิด 17:00 หยุดไม่แน่นอน
+  - Chao Chao Sanjo Kiyamachi (餃子 ちゃおちゃお) เกี๊ยวซ่าราคาถูก คิวยาว
 - **ประมาณ 20:00–20:45:** กลับโรงแรมและพัก — Night 1; หากไม่ออกไป Gion ให้กินใกล้โรงแรมแล้วนอนต่อได้
 
 **เมื่อช้า/เหนื่อย:** รักษาเวลาพักในห้องเป็นหลัก เลื่อนหรืองด Gion / Pontocho ได้ทั้งหมด หากเที่ยวบินหรือ ตม. ช้าจนถึงโรงแรมหลัง 15:00 ให้เช็คอินก่อนแล้วค่อยกิน ไม่มีสถานที่ที่ต้องรีบเก็บในวันนี้ ถ้าพลาด Gion ให้ใช้ย่าน Sanjo / ริม Kamo หลังมื้อเย็น Day 2 แทน โดยไม่บังคับเดินครบสองฝั่ง
@@ -95,7 +99,7 @@
   - รอบค่ำรับเข้าชม **17:30–20:30 ปิด 21:00** ค่าเข้า **1,000 เยน** แยกตั๋วจากรอบกลางวัน [Eikando Official](https://www.eikando.or.jp/osirase.html)
   - ไปก่อนเปิดเป็นเวลาเผื่อคิว ไม่รับประกันว่าจะได้เข้ากลุ่มแรกหรือจุดถ่ายภาพว่าง
 - **19:00–20:00:** เผื่อเดินไป Keage ต่อ Subway Tozai → **Sanjo Keihan** แล้วเดินไปมื้อเย็น
-- **ประมาณ 20:00–21:00:** มื้อเย็นร้านหลัก **Sushi no Musashi สาขา Sanjo (寿しのむさし 三条本店)** หรือ **Katsukura Sanjo (かつくら 三条本店)** แถว Kawaramachi Sanjo งบ 2,500–4,000 เยน ตรวจเวลาเปิดก่อนไป ถ้าเหนื่อยให้นั่ง Subway กลับไปกิน **Chojiro Sushi** ที่สถานี Kyoto แทน
+- **ประมาณ 20:00–21:00:** มื้อเย็นทงคัตสึ **Katsukura Sanjo (かつくら 三条本店)** แถว Kawaramachi Sanjo งบ 2,500–4,000 เยน เปิด 11:00–21:00 สั่งรอบสุดท้าย 20:30 ต้องเข้าร้านก่อน 20:30 ถ้าเหนื่อยหรือไม่ทันให้นั่ง Subway กลับไปกิน **Katsukura สาขา Kyoto Station** (Porta / Isetan) แทน
 - **21:00–21:45:** กลับโรงแรม เลือก Subway จาก Kyoto Shiyakusho-mae → เปลี่ยนสายที่ **Karasuma Oike** → Kyoto หรือเส้นทางที่สะดวกจากร้านจริง — Night 2
 
 **เมื่อช้า/เหนื่อย:** เก็บ Kiyomizu / Eikando เป็นจุดหลัก งด Inari ได้เป็นอย่างแรก และรักษาเวลานอนพักที่โรงแรมช่วงบ่าย; ถ้าคิว Eikando ชนมื้อเย็นที่จอง ให้ปรับตามเงื่อนไขร้าน
@@ -117,7 +121,7 @@
 - **15:15–16:00:** City Bus จาก **Kinkakuji-michi → Shimogamo-jinja-mae** สาย 205 ผ่านทั้งสองป้าย เวลาเดินทางเป็นค่าประมาณ ตรวจรอบและค่าโดยสารจริง [Kyoto City Bus 205](https://www2.city.kyoto.lg.jp/kotsu/busdia/keitou/kto/20500.htm)
 - **16:00–16:40:** [Shimogamo Shrine](https://www.shimogamo-jinja.or.jp/prayers/question) และ **Tadasu no Mori ช่วงสั้น** ก่อนฟ้ามืดราว 16:45 เข้าสักการะฟรี เวลา 06:30–17:00 ส่วนการเข้าชมพิเศษจ่ายแยก; **ออกจาก Kinkakuji หลัง 15:30 ให้งด Shimogamo** แล้วกลับ Kyoto Station
 - **16:40–17:30:** เดินผ่าน Tadasu no Mori ลงใต้ไป **Demachiyanagi** ราว 15 นาที → Keihan ไป **Tofukuji** → JR Nara Line ไป Kyoto (Keihan ไม่เข้าสถานี Kyoto) หรือรถบัส 4 / 205 จาก Shimogamo-jinja-mae
-- **17:30–19:00:** [Sushi no Musashi](https://www.google.com/maps/search/?api=1&query=Sushi+no+Musashi+Kyoto+Station) ซูชิสายพานฝั่ง Hachijo Gate ใกล้โรงแรม คิวเดินเร็ว แล้วกลับพัก — Night 3; คิวยาวให้เปลี่ยนเป็นร้านใน Porta
+- **17:30–19:00:** [Chojiro Sushi](https://www.google.com/maps/search/?api=1&query=Chojiro+Sushi+Kyoto+Station) ซูชิสายพานเกรดดีในห้าง Avanti ฝั่ง Hachijo เผื่อเวลาเดินข้ามสถานี แล้วกลับพัก — Night 3; คิวยาวให้เปลี่ยนเป็น [Kanazawa Maimon Sushi](https://www.google.com/maps/search/?api=1&query=Kanazawa+Maimon+Sushi+Kyoto+Station+Porta) หรือร้านอื่นใน Porta
 
 **เก็บวัดทองเป็นจุดหลัก:** คง Arashiyama → Randen → Kinkakuji ตามตารางนี้ ส่วน Shimogamo เป็นจุดต่อท้ายที่งดได้ หากคิวมื้อกลางวันยาวให้งดของหวานก่อน
 
@@ -142,9 +146,9 @@
 - **16:15–17:15:** เดินริมแม่น้ำ Uji และ Uji Omotesando ช่วงพระอาทิตย์ตกราว 16:45 ซื้อชาตามแรง
 - **17:15–18:00:** เดินไป JR Uji แล้ว JR Nara Line กลับ Kyoto ราว 20–30 นาที
 - **18:00–20:00:** มื้อเย็นรอบสถานี Kyoto — Night 4
-  - **ซื้อชากลับบ้าน:** Nakamura Tokichi สาขาสถานี Kyoto (中村藤吉 京都駅店) มุมขายชา 銘茶売場 อยู่ชั้น 3 โซน Eat Paradise ใน JR Kyoto Isetan หน้าประตูตรวจตั๋ว JR ฝั่งตะวันตก (JR西口改札前) มุมขายชาเปิด 11:00–21:00 คาเฟ่ 11:00–22:00 วันหยุดตาม Isetan (ตรวจ 21 พ.ย.) อยู่ฝั่งตรงข้ามกับ Chojiro ให้แวะก่อนข้ามไปกินมื้อเย็น หรือหลังกินให้ถึงก่อน 21:00 [หน้าร้าน](https://tokichi.jp/pages/kyoto-station-store-page)
+  - **ซื้อชากลับบ้าน:** Nakamura Tokichi สาขาสถานี Kyoto (中村藤吉 京都駅店) มุมขายชา 銘茶売場 อยู่ชั้น 3 โซน Eat Paradise ใน JR Kyoto Isetan หน้าประตูตรวจตั๋ว JR ฝั่งตะวันตก (JR西口改札前) มุมขายชาเปิด 11:00–21:00 คาเฟ่ 11:00–22:00 วันหยุดตาม Isetan (ตรวจ 21 พ.ย.) อยู่ห้างเดียวกับร้าน ให้แวะซื้อชาก่อนขึ้นไปกินมื้อเย็น หรือหลังกินให้ลงมาถึงก่อน 21:00 [หน้าร้าน](https://tokichi.jp/pages/kyoto-station-store-page)
 
-**ร้านเย็น:** แผนหลัก [Chojiro Sushi](https://www.google.com/maps/search/?api=1&query=Chojiro+Sushi+Kyoto+Station) ซูชิสายพานเกรดดีในห้าง Avanti ฝั่ง Hachijo เผื่อเวลาเดินข้ามสถานี สำรอง Sushi no Musashi / Katsugyu / Porta
+**ร้านเย็น:** แผนหลัก [Ichiba Koji (京鴨一羽買いと京のおばんざい 市場小路)](https://www.google.com/maps/search/?api=1&query=Ichiba+Koji+JR+Kyoto+Isetan) เป็ดเกียวโตและ obanzai ชั้น 9 JR Kyoto Isetan มื้อเย็น 17:00–23:00 สั่งรอบสุดท้าย 22:00; ร้านเต็มหรือเหนื่อยให้ไป Kyoto Ramen Koji ชั้น 10 ตึกเดียวกัน (เปิดถึง 22:00) หรือราเม็ง Honke Daiichi-Asahi / Shinpuku Saikan ย่าน Takabashi ทางกลับโรงแรม
 
 **เมื่อช้า:** เข้า Todaiji ก่อนจุดอื่น ตัด Nigatsudo / Kasuga Taisha ก่อน และรักษาขบวน JR Nara → Uji ไม่เกิน 12:45 ; ถ้าถึง Uji ช้าให้ตัด Byodoin ก่อนแล้วไปลงทะเบียน CHAZUNA 14:30 แล้วเข้าสวน Byodoin หลังกิจกรรม (รับเข้าถึง 17:15)
 
@@ -258,7 +262,7 @@
 - **Haruka:** ซื้อก่อนออกเดินทาง (ตั๋วส่วนลดซื้อในญี่ปุ่นไม่ได้) 2,700 เยน/เที่ยว จองขากลับให้ถึง T2 ไม่เกิน 16:00; ขาไปเผื่อ ตม. และเที่ยวบินล่าช้า
 - **Day 3:** Shimogamo ต่อท้าย Kinkakuji ตรวจรอบรถบัสสาย 205 และทางกลับ Kyoto Station จริง; โทรเช็กว่า Taisho HANANA เปิดวันพฤหัส 3 ธ.ค. (075-862-8771) ถ้าสลับ Day 2 ↔ Day 3 ให้เช็กวันพุธแทน
 - **Day 6:** ถามโรงแรมเรื่อง late check-out และฝากกระเป๋าหลังเช็คเอาท์ถึงราว 12:00; คืนวันที่ 5 เก็บกระเป๋าให้เสร็จก่อนนอน
-- **Day 2:** ตรวจขบวน JR 06:22 ไป Inari และ Keihan Fushimi-Inari → Kiyomizu-Gojo จริง; โทรยืนยันว่า Hisago เปิดวันพุธ 2 ธ.ค. (075-561-2109); ตรวจเวลาเปิด Sushi no Musashi Sanjo / Katsukura Sanjo
+- **Day 2:** ตรวจขบวน JR 06:22 ไป Inari และ Keihan Fushimi-Inari → Kiyomizu-Gojo จริง; โทรยืนยันว่า Hisago เปิดวันพุธ 2 ธ.ค. (075-561-2109); มื้อเย็น Katsukura Sanjo สั่งรอบสุดท้าย 20:30 ต้องเข้าร้านก่อน 20:30
 - **คืนวันที่ 1:** ดูพยากรณ์ tenki.jp ตัดสินใจว่าจะสลับ Day 2 ↔ Day 3 หรือไม่
 - **Day 5:** ซื้อ e-ticket Kaiyukan แบบระบุเวลา วันที่ 5 ธ.ค. รอบเป้าหมาย 14:00 (หรือ 13:30) ตามที่ว่าง ตรวจราคาและเวลาเปิด-ปิดวันนั้นก่อนซื้อ; หากเข้า Tenshukaku เพิ่ม 1,200 เยนและใช้แทนช่วงเดินสวน
 - **Tax-free ก่อนเดินทาง:** เตรียม VJW และวิธีรับเงินคืนตามร้าน; ยืนยันสินค้าก่อนโหลดกระเป๋าที่บรรจุสินค้า
