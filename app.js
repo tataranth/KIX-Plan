@@ -318,7 +318,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function renderBudget() {
     const data = plan.budget; const host = $('#budgetContent'); if (!data) return;
     const travelers = data.travelers || 1;
-    const rows = [['รถสาธารณะ รวม Haruka', data.transport], ['อาหารและคาเฟ่', data.meals], ['ค่าเข้าชม + CHAZUNA + Kaiyukan', data.admissions], ['ภาษีที่พัก · สมมติ 400 × 5 คืน', data.accommodationTax], ['รวมก่อนเงินสำรอง', data.beforeReserve], ['เงินสำรอง', data.reserve], ['รวมพร้อมเงินสำรอง', data.total]];
+    const rows = [['รถสาธารณะ รวม Haruka', data.transport], ['อาหารและคาเฟ่', data.meals], ['ค่าเข้าชม + CHAZUNA + Kaiyukan', data.admissions], ['ภาษีที่พัก · 400 × 5 คืน', data.accommodationTax], ['รวมก่อนเงินสำรอง', data.beforeReserve], ['เงินสำรอง', data.reserve], ['รวมพร้อมเงินสำรอง', data.total]];
     const budgetRows = rows.map(([label, item], index) => {
       return `<div class="budget-row ${index === rows.length - 1 ? 'total' : ''}">
         <span>${escapeHTML(label)}</span>
@@ -334,7 +334,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="budget-details">
         <section>
           <h3>ภาษีที่พัก Kyoto</h3>
-          <p>มีผลตั้งแต่ 1 มี.ค. 2026; คิดจากราคาที่พักต่อคนต่อคืนตามฐานเมือง. แผนสมมติ 400 × 5 คืน = 2,000 JPY; โรงแรมต้องยืนยันตามราคาจองจริง.</p>
+          <p>มีผลตั้งแต่ 1 มี.ค. 2026; คิดจากราคาที่พักต่อคนต่อคืนตามฐานเมือง. ค่าห้อง 119,510 ÷ 5 คืน ÷ 2 คน ≈ 11,951 JPY/คน/คืน จึงเสีย 400 × 5 คืน = 2,000 JPY/คน จ่ายที่โรงแรม.</p>
           <ul>${taxBands}</ul>
           ${safeLink('https://kyoto.travel/en/news/tax-change/', 'Kyoto City · Accommodation Tax')}
         </section>
@@ -343,7 +343,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <p>ฐานค่าเข้า ${fmt(data.admissionBaseJPY)}: Kiyomizu 500 + Byodoin 700 + Todaiji 800 + Tenryuji Garden 500 + Kinkakuji 500 + Shimogamo เข้าสักการะฟรี + Eikando Night 1,000 + Kaiyukan งบเผื่อ ${fmt(data.kaiyukanEstimateJPY)}; รวม CHAZUNA ${fmt(data.chazunaJPY)} (ราคาจริง) เป็น ${fmt(data.admissionBaseJPY + data.chazunaJPY)}.</p>
           <ul>
             <li>Phoenix Hall เพิ่ม ${fmt(data.phoenixHallExtraJPY)}</li>
-            <li>งบสูงสุด ${fmt(data.admissions.maxJPY)} รวม Phoenix Hall และค่าเข้า Tenjuan หรือ Tenshukaku 1,200 JPY ตามสมมติฐาน Kaiyukan 3,500 JPY ซึ่งต้องปรับตามราคาจริง; ยังไม่รวม Nishinomaru; หักค่าเข้า Ginkakuji ออกแล้วและเก็บ Kinkakuji ตามแผน</li>
+            <li>งบสูงสุด ${fmt(data.admissions.maxJPY)} รวม Phoenix Hall และค่าเข้า Tenshukaku 1,200 JPY ตามสมมติฐาน Kaiyukan 3,500 JPY ซึ่งต้องปรับตามราคาจริง; ยังไม่รวม Nishinomaru; หักค่าเข้า Ginkakuji ออกแล้วและเก็บ Kinkakuji ตามแผน</li>
           </ul>
           <p>เงินสำรองรองรับค่าใช้จ่ายเพิ่มบางส่วนเท่านั้น. ไม่รวมเที่ยวบิน ค่าห้อง และช้อปปิ้ง.</p>
         </section>
