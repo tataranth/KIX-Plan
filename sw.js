@@ -3,7 +3,7 @@
 // Leaflet from the CDN: cache first (the URL is versioned and never changes).
 // Map tiles and external links are not handled here; they always need a connection.
 const CACHE = 'kyoto-handbook-v1';
-const APP_FILES = ['./', 'index.html', 'style.css', 'app.js', 'data.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png'];
+const APP_FILES = ['./', 'index.html', 'style.css', 'app.js', 'data.js', 'data.en.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 const CDN_FILES = ['https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'];
 const NETWORK_TIMEOUT_MS = 4000;
 
