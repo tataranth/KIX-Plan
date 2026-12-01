@@ -158,7 +158,7 @@ const PLAN_A_EN = {
         { id: "pa-d1-4", name: "Check in, shower and nap", desc: "The main rest of the day. Check-in starts at 15:00 per the hotel; set an alarm and reassess your energy. Waking late is fine, just shorten or skip the evening", transportInfo: "Rest at the hotel", cost: "Room as booked" },
         { id: "pa-d1-5", time: "17:30–19:00 · if up to it", name: "Head to Gion / the Kamo River for a short walk", desc: "Allow 17:30–18:15 to get there, then choose a short walk in Gion or along the Kamo; drop it entirely if still tired. No climbing to Kiyomizu tonight. Respect no-entry and no-photo signs; stop at Gion Tsujiri only if it's open and the queue is short", transportInfo: "Public transport by the actual route, then a short walk", cost: "As spent", optionalActivities: ["Skip the evening entirely if tired", "Gion Tsujiri only if open and the queue is short"], transit: [
           {},
-          { dir: "Toward 奈良 / Nara", board: "Platforms 8–10", tip: "Take a 普通 Local; Rapid / Miyakoji Rapid don't stop at Tofukuji" },
+          { dir: "Toward 奈良 / Nara", board: "Platforms 8–10", tip: "Any train works: 普通 Local, 区間快速 Regional Rapid and みやこ路快速 Miyakoji Rapid all stop at Tofukuji (JR timetable, checked 1 Dec); the うれしート car needs a seat ticket" },
           { dir: "Toward 出町柳 / Demachiyanagi", tip: "Tap out on the JR side and tap in on the Keihan side within the same station" },
           { to: "Gion / Kamo riverside" }
         ] },
