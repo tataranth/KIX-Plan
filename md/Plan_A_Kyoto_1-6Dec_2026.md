@@ -1,7 +1,7 @@
 # 🍁 แผน Kyoto Trip — พัก Kyoto 5 คืน (6 วัน 5 คืน)
 
 📅 **เดินทาง:** 1–6 ธันวาคม 2026  
-📝 **ปรับแผนล่าสุด:** 30 พฤศจิกายน 2026<br>
+📝 **ปรับแผนล่าสุด:** 1 ธันวาคม 2026<br>
 🔎 **ตรวจข้อมูล:** 14–30 พฤศจิกายน 2026 ตามแหล่งที่แนบ ไม่ใช่การยืนยันการจองหรือรอบรถ<br>
 🏨 **ที่พัก:** [APA Hotel Kyoto Ekihigashi](https://www.google.com/maps/search/?api=1&query=APA+Hotel+Kyoto+Ekihigashi) ตลอด 5 คืน — JR Kyoto Station **Central Gate** เดินประมาณ 3 นาที / Subway **Exit A5** เดินประมาณ 1 นาที ตาม [ข้อมูลโรงแรม](https://www3.apahotel.com/hotel/kansai/kyoto/kyoto-ekihigashi/)  
 🍵 **ธีม:** ธรรมชาติและวัดในเกียวโต ชาเมือง Uji กวางที่ Nara และปราสาท / พิพิธภัณฑ์สัตว์น้ำ / อาหาร Osaka
@@ -48,7 +48,7 @@
 | วัน | เส้นทางหลัก | อาหาร/ชา | งบรถสาธารณะต่อคน |
 | :--- | :--- | :--- | ---: |
 | **Day 1 — อ. 1 ธ.ค.** | KIX → ฝากกระเป๋า → กินใกล้สถานี → เช็คอิน 15:00 / นอนพัก → Gion หัวค่ำตามแรง | กลางวัน Katsugyu หน้าสถานี (สำรอง Sushi no Musashi); เย็น Kappa Sushi ที่ Pontocho | **3,200 เยน** |
-| **Day 2 — พ. 2 ธ.ค.** | Fushimi Inari เช้ามืด → Kiyomizu → Asahido / ถนนเก่า → พักที่โรงแรม → Suirokaku → Eikando รอบค่ำ | กลางวัน Wabiya Korekido (โอยาโกะดงหม้อหิน) / เย็น Katsukura Sanjo (สำรอง Katsukura สาขาสถานี) | **1,800 เยน** |
+| **Day 2 — พ. 2 ธ.ค.** | Kiyomizu ยามเช้า → Asahido / ถนนเก่า → Fushimi Inari → พักที่โรงแรม → Suirokaku → Eikando รอบค่ำ | กลางวัน Wabiya Korekido (โอยาโกะดงหม้อหิน) / เย็น Katsukura Sanjo (สำรอง Katsukura สาขาสถานี) | **1,800 เยน** |
 | **Day 3 — พฤ. 3 ธ.ค.** | Arashiyama → Randen เปลี่ยนที่ Katabiranotsuji → Kinkakuji → Shimogamo ช่วงสั้น (งดได้) | กลางวัน Taisho HANANA, ของหวาน % ARABICA หรือ Bread, Espresso & Arashiyama Garden ตามแรง; เย็น Chojiro Sushi ที่สถานี | **1,500 เยน** |
 | **Day 4 — ศ. 4 ธ.ค.** | Kyoto → Nara: Todaiji + Kasuga + กวาง → Uji: Byodoin + CHAZUNA → Kyoto | กลางวันที่ Nara / CHAZUNA 14:45 (จองแล้ว) / เย็น Ichiba Koji ที่ Isetan | **2,000 เยน** |
 | **Day 5 — ส. 5 ธ.ค.** | Kuromon → Osaka Castle → Osaka Aquarium Kaiyukan → Dotonbori → Kyoto | มื้อเช้าควบกลางวันที่ตลาด Kuromon / ของว่างแถว Tempozan / Takoyaki หรือ Okonomiyaki เย็น | **2,500 เยน** |
@@ -80,20 +80,20 @@
 
 **งบรถสาธารณะ:** 3,200 เยน รวม Haruka 2,700 เยนและเงินเผื่อเที่ยวเย็น ไม่รวมแท็กซี่
 
-### Day 2 | พุธ 2 ธันวาคม — Fushimi Inari เช้ามืด → Kiyomizu → ถนนเก่า → พักที่โรงแรม → Eikando รอบค่ำ
+### Day 2 | พุธ 2 ธันวาคม — Kiyomizu ยามเช้า → ถนนเก่า → Fushimi Inari → พักที่โรงแรม → Eikando รอบค่ำ
 
-- **06:10–06:27:** เดินไป JR Kyoto ขึ้น JR Nara Line ขบวน **普通 Local 06:22** ออกจาก Inari 06:27 (ตาราง JR วันธรรมดา ตรวจ 30 พ.ย. [JR West](https://timetable.jr-odekake.net/line-timetable/2300)) พลาดให้ขึ้น 06:35 (ออกจาก Inari 06:40); ขบวน Rapid / Miyakoji Rapid ไม่จอด Inari
-- **06:30–08:15:** [Fushimi Inari Taisha](https://www.google.com/maps/search/?api=1&query=Fushimi+Inari+Taisha) เดิน Senbon Torii → Okusha → **Yotsutsuji** ขึ้นราว 40–45 นาที ลงราว 30–40 นาที เข้าฟรีตลอด 24 ชม. พระอาทิตย์ขึ้นราว 06:45
-  - ถึง 07:30 แล้วยังไม่ถึง Yotsutsuji ให้หันกลับ; ฝนตกเบา ๆ ให้เดินแค่ Senbon Torii ถึง Okusha
-  - เพลียจากวันมาถึงมาก ให้งด Inari แล้วออกโรงแรม 07:15 ไป Kiyomizu ด้วย City Bus 206
-- **08:15–08:50:** เดินไป **Keihan Fushimi-Inari** ราว 5 นาที นั่ง Keihan ไป **Kiyomizu-Gojo** ราว 5–8 นาที แล้วเดินขึ้นเนิน Gojozaka 20–25 นาที (ขาเหนื่อยให้นั่งแท็กซี่ขึ้นเนิน)
-- **08:50–10:00:** [Kiyomizu-dera](https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera) งบเข้าชม 500 เยน วัดเปิดตั้งแต่ **06:00** ตาม [เว็บไซต์วัด](https://www.kiyomizudera.or.jp/en/location/); ไม่มีไฟประดับรอบค่ำช่วงทริป [ปฏิทินวัด](https://www.kiyomizudera.or.jp/event/)
-- **10:00–11:15:** แวะ [Asahido สาขาหลัก](https://www.asahido.co.jp/shops/) 15–25 นาที แล้วเดิน Sannenzaka / Ninenzaka ตามแรง ร้านหลักเปิด **09:30–18:00** (ตรวจ 21 ต.ค.)
-- **11:15–12:30:** มื้อกลางวัน [Wabiya Korekido สาขาหลัก Gion Hanamikoji (侘家古暦堂)](https://www.google.com/maps/search/?api=1&query=Wabiya+Korekido+Gion+Hanamikoji) โอยาโกะดงหม้อหิน (石焼親子丼) ตอกไข่ดิบเพิ่มที่โต๊ะ ปิดท้ายแบบดาชิชาซึเกะได้ เดินจาก Ninenzaka ผ่าน Yasaka Shrine ราว 15 นาที งบราว 2,300–2,900 เยน
+- **07:30–08:10:** ออกโรงแรม เดินไป Kyoto Station Bus Terminal ขึ้น **City Bus 206** (ป้าย D2 ตรวจป้ายที่สถานีอีกครั้ง) ไปป้าย **Gojozaka** ราว 15–20 นาที แล้วเดินขึ้นเนิน Gojozaka / Chawanzaka 10–15 นาที (ไม่อยากเดินขึ้นเนินแต่เช้าให้นั่งแท็กซี่จากโรงแรมถึงหน้าวัด)
+- **08:10–09:30:** [Kiyomizu-dera](https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera) ช่วงที่คนยังน้อยและใบไม้แดงกำลังสวย งบเข้าชม 500 เยน วัดเปิดตั้งแต่ **06:00** ตาม [เว็บไซต์วัด](https://www.kiyomizudera.or.jp/en/location/); ไม่มีไฟประดับรอบค่ำช่วงทริป [ปฏิทินวัด](https://www.kiyomizudera.or.jp/event/)
+- **09:30–11:00:** แวะ [Asahido สาขาหลัก](https://www.asahido.co.jp/shops/) 15–25 นาที แล้วเดิน Sannenzaka / Ninenzaka ช่วงที่ร้านเริ่มเปิด ร้านหลักเปิด **09:30–18:00** (ตรวจ 21 ต.ค.)
+- **11:00–12:30:** มื้อกลางวัน [Wabiya Korekido สาขาหลัก Gion Hanamikoji (侘家古暦堂)](https://www.google.com/maps/search/?api=1&query=Wabiya+Korekido+Gion+Hanamikoji) โอยาโกะดงหม้อหิน (石焼親子丼) ตอกไข่ดิบเพิ่มที่โต๊ะ ปิดท้ายแบบดาชิชาซึเกะได้ เดินจาก Ninenzaka ผ่าน Yasaka Shrine ราว 15 นาที ถึงราว 11:15 รอร้านเปิด 11:30 จึงไม่ต้องจอง งบราว 2,300–2,900 เยน
   - ใช้แทน Hisago (ひさご) ที่[ปิดถาวรแล้ว](https://tabelog.com/en/kyoto/A2601/A260301/26001942/) (ตรวจ 30 พ.ย.)
-  - กลางวันเปิด **11:30–14:30** หยุดวันอาทิตย์ ตาม[เว็บไซต์ร้าน](https://www.wabiya.com/) (ตรวจ 30 พ.ย.) โทร 075-532-3355 กลางวันจองทางโทรศัพท์ไม่ได้ ถ้าอยากชัวร์จอง[แพลนเข้าร้าน 12:00 ใน Ikyu](https://restaurant.ikyu.com/111322/plan12189785) ไม่งั้นไปถึงก่อน 11:30
+  - กลางวันเปิด **11:30–14:30** หยุดวันอาทิตย์ ตาม[เว็บไซต์ร้าน](https://www.wabiya.com/) (ตรวจ 30 พ.ย.) โทร 075-532-3355 กลางวันจองทางโทรศัพท์ไม่ได้ ถ้าจอง[แพลนเข้าร้าน 12:00 ใน Ikyu](https://restaurant.ikyu.com/111322/plan12189785) ให้เดินถนนเก่านานขึ้นแล้วเลื่อน Inari ช้าลง 30 นาที
   - ถ้าคิวเกิน 30 นาทีให้เปลี่ยนเป็น [Gion Yorozuya (祇をん 萬屋)](https://rurubu.jp/andmore/spot/80026911) อุด้งต้นหอม เปิดราว 12:00 หยุดไม่แน่นอน โทร 075-551-3409
-- **12:30–16:00:** กลับไป**นอนพักที่โรงแรม** City Bus 206 จากป้าย Higashiyama Yasui ไป Kyoto Station ราว 20–25 นาที ออกจากโรงแรมไม่เกิน 16:00
+- **12:30–12:55:** เดินไป **Keihan Gion-Shijo** 7–10 นาที นั่ง Keihan ไปทาง Yodoyabashi ลง **Fushimi-Inari** 8–10 นาที แล้วเดินถึงประตูศาลเจ้า 5 นาที
+- **12:55–14:00:** [Fushimi Inari Taisha](https://www.google.com/maps/search/?api=1&query=Fushimi+Inari+Taisha) เดิน Senbon Torii → Okusha แล้วเดินขึ้นต่อตามแรง เข้าฟรีตลอด 24 ชม.
+  - **ถึง 13:30 ให้หันกลับ** ไม่ขึ้นถึง Yotsutsuji; ช่วงบ่ายคนแน่นที่สุดตรง Senbon Torii ช่วงต้น เดินเลย Okusha ขึ้นไปคนจะบางลง
+  - ฝนตกเบา ๆ ให้เดินแค่ Senbon Torii ถึง Okusha; เหนื่อยหลังมื้อกลางวันให้งด Inari แล้วขึ้น City Bus 206 จากป้าย Higashiyama Yasui กลับโรงแรม
+- **14:00–16:00:** ขึ้น **JR Nara Line** จากสถานี Inari หน้าประตูศาลเจ้าไป Kyoto 5 นาที ถึงโรงแรมราว 14:15 แล้ว**นอนพักที่โรงแรม** ออกจากโรงแรมไม่เกิน 16:00
 - **16:00–16:35:** Subway Kyoto → **Karasuma Oike** เปลี่ยนสาย Tozai → **Keage** แล้วเดินลอดอุโมงค์ Nejiri-manpo
 - **16:35–17:15:** เดินผ่าน [Suirokaku / Nanzenji ด้านนอก](https://www.google.com/maps/search/?api=1&query=Suirokaku+Nanzenji) ช่วงพระอาทิตย์ตกราว 16:45 ไม่เข้าส่วนที่เก็บค่าเข้า ช้าให้เดินตรงไป Eikando 10–15 นาที
 - **17:15–ประมาณ 19:00:** ต่อคิวและชม [Eikando รอบค่ำ](https://www.google.com/maps/search/?api=1&query=Eikando+Temple)
@@ -103,11 +103,11 @@
 - **ประมาณ 20:00–21:00:** มื้อเย็นทงคัตสึ **Katsukura Sanjo (かつくら 三条本店)** แถว Kawaramachi Sanjo งบ 2,500–4,000 เยน เปิด 11:00–21:00 สั่งรอบสุดท้าย 20:30 ต้องเข้าร้านก่อน 20:30 ถ้าเหนื่อยหรือไม่ทันให้นั่ง Subway กลับไปกิน **Katsukura สาขา Kyoto Station** (Porta / Isetan) แทน
 - **21:00–21:45:** กลับโรงแรม เลือก Subway จาก Kyoto Shiyakusho-mae → เปลี่ยนสายที่ **Karasuma Oike** → Kyoto หรือเส้นทางที่สะดวกจากร้านจริง — Night 2
 
-**เมื่อช้า/เหนื่อย:** เก็บ Kiyomizu / Eikando เป็นจุดหลัก งด Inari ได้เป็นอย่างแรก และรักษาเวลานอนพักที่โรงแรมช่วงบ่าย; ถ้าคิว Eikando ยาวจนเข้า Katsukura Sanjo ไม่ทัน 20:30 ให้ไป Katsukura สาขาสถานี Kyoto แทน
+**เมื่อช้า/เหนื่อย:** เก็บ Kiyomizu / Eikando เป็นจุดหลัก งด Inari ได้เป็นอย่างแรก (ไปเช้าวันที่ 6 แทนได้) และรักษาเวลานอนพักที่โรงแรมช่วงบ่าย; ถ้าคิว Eikando ยาวจนเข้า Katsukura Sanjo ไม่ทัน 20:30 ให้ไป Katsukura สาขาสถานี Kyoto แทน
 
-**สลับ Day 2 ↔ Day 3 เมื่อพุธฝนตก:** ดูพยากรณ์ tenki.jp คืนวันที่ 1 ถ้า 2 ธ.ค. ฝนตกและ 3 ธ.ค. แดดดี ให้ไป Arashiyama / Kinkakuji วันพุธ และ Inari / Kiyomizu / Eikando วันพฤหัส (วันธรรมดาเหมือนกัน ใช้ขบวน 06:22 ได้) ร้านและ Eikando รอบค่ำเปิดทั้งสองวัน
+**สลับ Day 2 ↔ Day 3 เมื่อพุธฝนตก:** ดูพยากรณ์ tenki.jp คืนวันที่ 1 ถ้า 2 ธ.ค. ฝนตกและ 3 ธ.ค. แดดดี ให้ไป Arashiyama / Kinkakuji วันพุธ และ Inari / Kiyomizu / Eikando วันพฤหัส (วันธรรมดาเหมือนกัน ใช้ลำดับเดิมได้) ร้านและ Eikando รอบค่ำเปิดทั้งสองวัน
 
-**งบรถสาธารณะ:** **1,800 เยน** รวม JR ไป Inari, Keihan ไป Kiyomizu-Gojo, รถบัสกลับโรงแรม, Subway และเงินเผื่อ ไม่รวมแท็กซี่
+**งบรถสาธารณะ:** **1,800 เยน** รวมรถบัสไป Kiyomizu, Keihan ไป Fushimi-Inari, JR กลับโรงแรม, Subway และเงินเผื่อ ไม่รวมแท็กซี่
 
 ### Day 3 | พฤหัสบดี 3 ธันวาคม — Arashiyama, Taisho HANANA, Randen, Kinkakuji และ Shimogamo ช่วงสั้น
 
@@ -213,7 +213,7 @@
 
 | สถานที่ | ใช้แทน | ข้อมูลและข้อจำกัด |
 | :--- | :--- | :--- |
-| **Kenninji** | Kiyomizu ใน Day 2 เมื่อฝนตก/ไม่ไหวกับเนิน | เปิด 10:00 จึงใช้แผนสาย: งด Kiyomizu / Asahido ชม Kenninji แล้วกินกลางวัน พักที่โรงแรม และไป Eikando ตามแผน รับเข้าถึง 16:30 ปิด 17:00 ค่าเข้า **800 เยน**; งดกิจกรรมคัดพระสูตรช่วงทริป [เวลา/ราคา](https://www.kenninji.jp/access/) |
+| **Kenninji** | Kiyomizu ใน Day 2 เมื่อฝนตก/ไม่ไหวกับเนิน | เปิด 10:00 จึงใช้แผนสาย: งด Kiyomizu / Asahido ชม Kenninji แล้วกินกลางวัน ไป Inari ตามแรง (ฝนตกให้เดินแค่ Senbon Torii) พักที่โรงแรม และไป Eikando ตามแผน รับเข้าถึง 16:30 ปิด 17:00 ค่าเข้า **800 เยน**; งดกิจกรรมคัดพระสูตรช่วงทริป [เวลา/ราคา](https://www.kenninji.jp/access/) |
 | **Ippodo / Kaboku** | Nishiki ใน Day 6 เมื่อให้ความสำคัญกับชา | เลือกแห่งเดียว: หลังเช็คเอาท์ขึ้น Subway Karasuma ไป Karasuma Oike ต่อ Tozai ไป Kyoto Shiyakusho-mae แล้วเดิน ถึงราว 10:30; ซื้อชา/ดื่มสั้น 10:30–11:00 ตามคิว (งด Tearoom หากรอคิว) แล้วกลับ Kyoto ทาง Subway เปลี่ยนสายที่ Karasuma Oike แล้วไป Isetan ร้านเปิด 10:00–17:00 สั่งสุดท้าย 16:30 หยุดพุธที่สองของเดือน ตรวจประกาศพิเศษ [เว็บไซต์ร้าน](https://global.ippodo-tea.co.jp/pages/store-kyoto) |
 | **Taiho-an** | CHAZUNA ใน Day 4 เมื่อจองไม่ได้ | ร้านชาของเมือง Uji ใกล้ Byodoin: Usucha 1,500 เยน ราว 20–30 นาที หรือคอร์สลงมือชง 3,600 เยน ราว 40 นาที (จองก่อนอย่างน้อย 3 วัน) ต้องจองรอบ เลือกรอบหลังถึง Uji ราว 13:20 และจบก่อน Byodoin ปิดรับ 17:15 [Uji Tourist Association](https://www.kyoto-uji-kankou.or.jp/taihoan-en.html) / [ฟอร์มจอง Usucha](https://select-type.com/rsv/?id=Ws7OUpqMtgo&c_id=430293&w_flg=1) |
 
@@ -263,7 +263,7 @@
 - **Haruka:** ซื้อก่อนออกเดินทาง (ตั๋วส่วนลดซื้อในญี่ปุ่นไม่ได้) 2,700 เยน/เที่ยว จองขากลับให้ถึง T2 ไม่เกิน 16:00; ขาไปเผื่อ ตม. และเที่ยวบินล่าช้า
 - **Day 3:** Shimogamo ต่อท้าย Kinkakuji ตรวจรอบรถบัสสาย 205 และทางกลับ Kyoto Station จริง; โทรเช็กว่า Taisho HANANA เปิดวันพฤหัส 3 ธ.ค. (075-862-8771) ถ้าสลับ Day 2 ↔ Day 3 ให้เช็กวันพุธแทน
 - **Day 6:** ถามโรงแรมเรื่อง late check-out และฝากกระเป๋าหลังเช็คเอาท์ถึงราว 12:00; คืนวันที่ 5 เก็บกระเป๋าให้เสร็จก่อนนอน
-- **Day 2:** ตรวจขบวน JR 06:22 ไป Inari และ Keihan Fushimi-Inari → Kiyomizu-Gojo จริง; จองแพลนกลางวัน 12:00 ของ Wabiya Korekido ใน Ikyu หรือโทรเช็ก 075-532-3355 (Hisago ปิดถาวรแล้ว); มื้อเย็น Katsukura Sanjo สั่งรอบสุดท้าย 20:30 ต้องเข้าร้านก่อน 20:30
+- **Day 2:** ตรวจป้าย City Bus 206 ที่ Kyoto Station และ Keihan Gion-Shijo → Fushimi-Inari จริง; ไปถึง Wabiya Korekido ก่อนร้านเปิด 11:30 (ถ้าจองแพลน 12:00 ใน Ikyu ให้เลื่อน Inari ช้าลง 30 นาที) หรือโทรเช็ก 075-532-3355 (Hisago ปิดถาวรแล้ว); มื้อเย็น Katsukura Sanjo สั่งรอบสุดท้าย 20:30 ต้องเข้าร้านก่อน 20:30
 - **คืนวันที่ 1:** ดูพยากรณ์ tenki.jp ตัดสินใจว่าจะสลับ Day 2 ↔ Day 3 หรือไม่
 - **Day 5:** ซื้อ e-ticket Kaiyukan แบบระบุเวลา วันที่ 5 ธ.ค. รอบเป้าหมาย 14:00 (หรือ 13:30) ตามที่ว่าง ตรวจราคาและเวลาเปิด-ปิดวันนั้นก่อนซื้อ; หากเข้า Tenshukaku เพิ่ม 1,200 เยนและใช้แทนช่วงเดินสวน
 - **Tax-free ก่อนเดินทาง:** เตรียม VJW และวิธีรับเงินคืนตามร้าน; ยืนยันสินค้าก่อนโหลดกระเป๋าที่บรรจุสินค้า

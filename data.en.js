@@ -21,14 +21,14 @@ const PLAN_A_EN = {
     ]
   },
 
-  footerNote: "Plan last updated 30 Nov 2026 · Information checked 14–30 Nov against the linked sources · Daily times are a planning frame, not booked departures · Check your bookings and notices before you go",
+  footerNote: "Plan last updated 1 Dec 2026 · Information checked 14–30 Nov against the linked sources · Daily times are a planning frame, not booked departures · Check your bookings and notices before you go",
 
   preTripChecklist: [
     "Compare MM092/MM091 times, baggage and check-in rules with the latest booking",
     "Confirm with the hotel how luggage storage works before check-in and after check-out",
     "Day 4: CHAZUNA booked for 4 Dec, 14:45 session, 2 people, English, 5,600 yen paid; keep the PDF ticket (with QR) offline on your phone; refund if cancelled at least 1 day before; call 0774-24-2700 to ask how long the session runs",
     "Haruka: buy before leaving (the discount ticket can't be bought in Japan) 2,700 yen/trip; book the return to reach T2 by 16:00",
-    "Day 2: book Wabiya Korekido's 12:00 lunch plan on Ikyu or call 075-532-3355 (Hisago has closed for good); dinner at Katsukura Sanjo has last orders at 20:30, so be inside before 20:30",
+    "Day 2: arrive at Wabiya Korekido before it opens at 11:30, no booking needed (if you book the 12:00 plan on Ikyu, push Inari back 30 minutes); call 075-532-3355 to check (Hisago has closed for good); dinner at Katsukura Sanjo has last orders at 20:30, so be inside before 20:30",
     "On the night of Day 1, check tenki.jp: if 2 Dec is rainy and 3 Dec is clear, swap Day 2 ↔ Day 3",
     "Buy the timed Kaiyukan e-ticket for 5 Dec, aiming for 14:00 (or 13:30) depending on availability; check the price and opening hours for that day before buying",
     "Day 3: call to check Taisho HANANA is open on Thursday 3 Dec (075-862-8771) as it closes irregularly; if you swap Day 2 ↔ Day 3, check Wednesday instead",
@@ -97,7 +97,7 @@ const PLAN_A_EN = {
     { replaces: "Nishiki on Day 6 if tea matters more", note: "Pick one; buy tea or a quick drink 10:30–11:00 depending on the queue, then go to Isetan at the station; open 10:00–17:00, last order 16:30, closed the second Wednesday of the month, check special notices" },
     {
       replaces: "Kiyomizu on Day 2 if it rains or the hill is too much",
-      note: "Start at 10:00, skip Kiyomizu / Asahido, then lunch, rest at the hotel and go to Eikando as planned; last entry 16:30, closes 17:00, admission 800 yen; no sutra-copying during the trip"
+      note: "Start at 10:00, skip Kiyomizu / Asahido, then lunch, Inari as energy allows (only Senbon Torii if it rains), rest at the hotel and go to Eikando as planned; last entry 16:30, closes 17:00, admission 800 yen; no sutra-copying during the trip"
     },
     {
       replaces: "CHAZUNA on Day 4 if it can't be booked",
@@ -107,8 +107,8 @@ const PLAN_A_EN = {
 
   contingencies: [
     { title: "Day 1: rest first, evening as energy allows", detail: "Keep the 15:00 check-in and rest until about 17:30; Gion / Pontocho can be dropped entirely. If you arrive after 15:00, check in first and eat afterwards" },
-    { title: "Day 2: Kiyomizu / Eikando", detail: "Early start right after arrival day. If very tired, skip Inari and leave for Kiyomizu at 07:15 on City Bus 206; if it's 07:30 and you haven't reached Yotsutsuji, turn back; keep the afternoon nap at the hotel. If the Wabiya Korekido queue is over 30 minutes, switch to Gion Yorozuya (green onion udon)" },
-    { title: "Day 2 ↔ Day 3: swap if Wednesday is rainy", detail: "Check tenki.jp on the night of Day 1. If 2 Dec is rainy and 3 Dec is clear, do Arashiyama / Kinkakuji on Wednesday and Inari / Kiyomizu / Eikando on Thursday (both weekdays, so the 06:22 train still works); the restaurants and Eikando's night opening run on both days" },
+    { title: "Day 2: Kiyomizu / Eikando", detail: "Leave the hotel at 07:30 for Kiyomizu on City Bus 206; at Inari, turn back at 13:30; if tired after lunch, skip Inari and take City Bus 206 back to the hotel (you can do Inari on the morning of Day 6 instead); keep the afternoon nap at the hotel. If the Wabiya Korekido queue is over 30 minutes, switch to Gion Yorozuya (green onion udon)" },
+    { title: "Day 2 ↔ Day 3: swap if Wednesday is rainy", detail: "Check tenki.jp on the night of Day 1. If 2 Dec is rainy and 3 Dec is clear, do Arashiyama / Kinkakuji on Wednesday and Inari / Kiyomizu / Eikando on Thursday (both weekdays, so the same order works); the restaurants and Eikando's night opening run on both days" },
     { title: "Day 3: Shimogamo can be dropped", detail: "Keep Arashiyama → Randen → Kinkakuji as the core. If you leave Kinkakuji after 15:30, skip Shimogamo and return to Kyoto Station; queue for Taisho HANANA around 10:30, switch restaurants if the wait is over about 60 minutes, and drop dessert before pushing back the Randen" },
     { title: "Day 4: running late in Nara / Uji", detail: "Do Todaiji first; if late, cut Nigatsudo / Kasuga Taisha first. Take the JR Nara → Uji train by 12:45; if you reach Uji late, skip Byodoin first, register at CHAZUNA at 14:30, then visit Byodoin's garden after the session (last entry 17:15)" },
     { title: "Day 5: protect the Kaiyukan slot", detail: "If late, tired or in heavy rain, cut the castle park walk first and keep the Kaiyukan slot and a snack before going in; leave Dotonbori by 19:45; head back earlier if tired" },
@@ -172,30 +172,30 @@ const PLAN_A_EN = {
     },
     {
       dayNum: 2,
-      critical: "Catch the 06:22 train · Kiyomizu / Eikando are the main stops · reach Eikando before 17:30",
-      risk: "Early start right after arrival day. If it's 07:30 and you haven't reached Yotsutsuji, turn back; if very tired, skip Inari and leave for Kiyomizu at 07:15; keep the afternoon nap at the hotel",
+      critical: "Leave at 07:30 on City Bus 206 · Kiyomizu / Eikando are the main stops · reach Eikando before 17:30",
+      risk: "Inari is most crowded at Senbon Torii in the afternoon; turn back at 13:30. If tired after lunch, skip Inari and take City Bus 206 back to the hotel; keep the afternoon nap at the hotel",
       date: "2 Dec 2026 (Wed)",
-      title: "Fushimi Inari at dawn → Kiyomizu → old streets → rest at the hotel → Eikando at night",
+      title: "Kiyomizu in the morning → old streets → Fushimi Inari → rest at the hotel → Eikando at night",
       checkpoints: [
-        { id: "pa-d2-0", name: "Fushimi Inari Taisha → Yotsutsuji viewpoint", desc: "Take the 06:22 普通 Local from Kyoto, leaving Inari at 06:27 (JR weekday timetable, checked 30 Nov). Walk through Senbon Torii → Okusha → Yotsutsuji: about 40–45 minutes up, 30–40 minutes down; if you miss it, take the 06:35 (leaves Inari 06:40); free entry 24 hours, sunrise about 06:45 so it's still dim at first; after Okusha it's continuous stone steps, wear a light layer over a jacket you can take off; if it's 07:30 and you haven't reached Yotsutsuji, turn back; in light rain the stone steps are slippery, so only walk Senbon Torii to Okusha and back; be back at the gate by 08:15 and walk to Keihan Fushimi-Inari", transportInfo: "JR Kyoto → Inari (Local train)", choiceNote: "06:22 train · if it's 07:30 and you haven't reached Yotsutsuji, turn back", warning: "Rapid / Miyakoji Rapid trains don't stop at Inari; take only a 普通 Local", transit: [
-          {},
-          { dir: "Toward 奈良 / Nara", board: "Platforms 8–10", tip: "06:22 普通 Local (backup 06:35)" },
-          { to: "Fushimi Inari gate" }
+        { id: "pa-d2-1", time: "07:30–09:30 · incl. travel", name: "Kiyomizu-dera in the morning", desc: "Leave the hotel at 07:30, take City Bus 206 to the Gojozaka stop and walk uphill, reaching the temple around 08:10 and staying until 09:30, while it's still quiet and the leaves are at their best; opens 06:00, admission 500 yen; if you'd rather not climb the hill this early, take a taxi from the hotel to the temple; no evening illumination during the trip", transportInfo: "City Bus 206, then walk uphill; taxi extra if you choose it", transit: [
+          { to: "Kyoto Station Bus Terminal 京都駅前" },
+          { dir: "Toward 東山通 北大路バスターミナル / Higashiyama-dori, Kitaoji BT", board: "Stop D2 (double-check the sign at the station)", tip: "Board at the back door, tap your IC card when leaving by the front door" },
+          { to: "Kiyomizu-dera (walk up Gojozaka / Chawanzaka)" }
         ] },
-        { id: "pa-d2-1", time: "08:15–10:00 · incl. travel", desc: "Keihan from Fushimi-Inari to Kiyomizu-Gojo, then walk up the Gojozaka slope, reaching the temple around 08:50 and staying until 10:00; opens 06:00, admission 500 yen; if your legs are tired from the mountain, take a taxi up the hill from Kiyomizu-Gojo; no evening illumination during the trip", transportInfo: "Keihan Main Line, then walk uphill; taxi extra if you choose it", transit: [
-          { from: "Fushimi Inari gate" },
-          { dir: "Toward 出町柳 / Demachiyanagi", tip: "Any train that stops works; a 普通 Local always stops" },
-          { to: "Kiyomizu-dera (walk up the Gojozaka slope)" }
-        ] },
-        { id: "pa-d2-9", desc: "Asahido's main shop is open 09:30–18:00; stop for 15–25 minutes, then stroll the old streets at your own pace", transportInfo: "Walk down from Kiyomizu, then on toward Yasaka Shrine", cost: "Shopping as spent", transit: [
+        { id: "pa-d2-9", desc: "Asahido's main shop is open 09:30–18:00; stop for 15–25 minutes, then stroll Sannenzaka / Ninenzaka as the shops open, no need to hurry; leave Ninenzaka around 11:00", transportInfo: "Walk down from Kiyomizu, then on toward Yasaka Shrine", cost: "Shopping as spent", transit: [
           { tip: "Downhill walk" }
         ] },
-        { id: "pa-d2-3", name: "Lunch at Wabiya Korekido (stone-pot oyakodon)", desc: "Stone-pot oyakodon (石焼親子丼) on Hanamikoji near Yasaka Shrine: crack a raw egg in at the table and finish it as dashi chazuke, about 2,300–2,900 yen; replaces Hisago, which has closed for good (Tabelog, checked 30 Nov); lunch 11:30–14:30, closed Sundays (restaurant website, checked 30 Nov), tel 075-532-3355; lunch can't be booked by phone, so to be sure book the 12:00 plan on Ikyu, otherwise arrive before 11:30; if the queue is over 30 minutes, switch to Gion Yorozuya (祇をん 萬屋) green onion udon, opens around 12:00, irregular closing days, tel 075-551-3409; the map pin is approximate", transportInfo: "Walk from Ninenzaka past Yasaka Shrine to Hanamikoji", cost: "Approx. 2,300–2,900 JPY", transit: [
+        { id: "pa-d2-3", name: "Lunch at Wabiya Korekido (stone-pot oyakodon)", desc: "Arrive around 11:15 and wait for the 11:30 opening, so no booking is needed; stone-pot oyakodon (石焼親子丼) on Hanamikoji near Yasaka Shrine: crack a raw egg in at the table and finish it as dashi chazuke, about 2,300–2,900 yen; replaces Hisago, which has closed for good (Tabelog, checked 30 Nov); lunch 11:30–14:30, closed Sundays (restaurant website, checked 30 Nov), tel 075-532-3355; lunch can't be booked by phone; if you book the 12:00 plan on Ikyu, spend longer on the old streets and push Inari back 30 minutes; if the queue is over 30 minutes, switch to Gion Yorozuya (祇をん 萬屋) green onion udon, opens around 12:00, irregular closing days, tel 075-551-3409; the map pin is approximate", transportInfo: "Walk from Ninenzaka past Yasaka Shrine to Hanamikoji", cost: "Approx. 2,300–2,900 JPY", transit: [
           { to: "Wabiya Korekido (Hanamikoji)" }
         ] },
-        { id: "pa-d2-5", name: "Back to the hotel for a nap", desc: "Up since 05:45 right after arrival day, so go back for about 2 hours of sleep before the evening; if the lunch queue made you late, take a taxi back; leave the hotel by 16:00", transportInfo: "City Bus 206 from Higashiyama Yasui to Kyoto Station", transit: [
-          { to: "Higashiyama Yasui stop 東山安井" },
-          { dir: "Toward 京都駅 / Kyoto Station", tip: "Board at the back door, tap your IC card when leaving by the front door" },
+        { id: "pa-d2-0", time: "12:30–14:00 · incl. travel", name: "Fushimi Inari Taisha (Senbon Torii → Okusha)", desc: "Keihan from Gion-Shijo to Fushimi-Inari, reaching the gate around 12:55. Walk Senbon Torii → Okusha, then further up as energy allows; turn back at 13:30, without going as far as Yotsutsuji; the afternoon crowd is thickest at the start of Senbon Torii and thins out past Okusha; free entry 24 hours; in light rain the stone steps are slippery, so only walk Senbon Torii to Okusha and back; if tired after lunch, skip it and take City Bus 206 from Higashiyama Yasui back to the hotel", transportInfo: "Keihan Gion-Shijo → Fushimi-Inari, then walk", choiceNote: "Turn back at 13:30 · skip if tired", transit: [
+          { from: "Wabiya Korekido" },
+          { dir: "Toward 淀屋橋 / Yodoyabashi", tip: "Any train that stops at Fushimi-Inari works; a 普通 Local always stops" },
+          { to: "Fushimi Inari gate" }
+        ] },
+        { id: "pa-d2-5", name: "Back to the hotel for a nap", desc: "Take JR from Inari station, right by the shrine gate, 5 minutes to Kyoto; reach the hotel around 14:15 and rest before the evening; leave the hotel by 16:00", transportInfo: "JR Nara Line from Inari to Kyoto", transit: [
+          { from: "Fushimi Inari gate" },
+          { dir: "Toward 京都 / Kyoto", tip: "Every train that stops at Inari runs into Kyoto" },
           {}
         ] },
         { id: "pa-d2-6", name: "Suirokaku / Nanzenji (outside) on the way to Eikando", desc: "Walk past the brick Suirokaku aqueduct and the outside of the Sanmon gate around sunset, about 16:45; no need to enter the paid buildings; if late, walk straight to Eikando", transportInfo: "Subway Kyoto → Karasuma Oike, change to the Tozai Line → Keage, then walk", transit: [
