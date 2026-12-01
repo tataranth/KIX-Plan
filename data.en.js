@@ -90,7 +90,7 @@ const PLAN_A_EN = {
     },
     { title: "Byodoin — inside Phoenix Hall", desc: "Day 4, Byodoin 13:30–14:20 before CHAZUNA: for inside Phoenix Hall, pick the 13:50 entry. Timed tickets are sold in the garden every 20 minutes (last 16:10), 35 people per entry, and can sell out; a missed entry can't be changed or refunded (checked 25 Nov)", linkLabel: "Byodoin — visitors per entry" },
     { title: "CHAZUNA — matcha grinding experience", desc: "Booked for 4 Dec, 14:45 session, 2 people, English. Be at the registration point by the entrance at 14:30 and show the QR on the ticket; 2,800 yen/adult including the tea museum ticket, paid; refund if cancelled at least 1 day before, none within 24 hours or for no-shows; open 09:00–17:00 with no regular closing day; session length not yet confirmed, ask on 0774-24-2700", linkLabel: "CHAZUNA — booking page", secondaryLinkLabel: "CHAZUNA — December schedule" },
-    { title: "Autumn leaves — checked 26 Nov", desc: "Kiyomizu / Eikando / Nanzenji / Arashiyama / Tenryuji are at their best now; Eikando and Nanzenji are expected to start falling around 4–5 Dec, so Day 2 should still make it; Arashiyama / Tenryuji on 3 Dec should still look good but near the end; Shimogamo has only just started turning and usually peaks early to mid December; these are forecasts, check conditions before each day" }
+    { title: "Autumn leaves — checked 1 Dec", desc: "Tofukuji at its best as of 30 Nov, expected to start falling around 6 Dec; Kiyomizu at its best since 24 Nov, falling from around 5 Dec; Eikando at its best since 23 Nov, falling from around 6 Dec, so Day 2 should still make it; Tenryuji / Arashiyama expected to start falling around 2 Dec, so 3 Dec is the tail end; no recent report for Shimogamo, which usually peaks early to mid December; these are forecasts, check conditions before each day" }
   ],
 
   alternatives: [
@@ -230,9 +230,9 @@ const PLAN_A_EN = {
       date: "3 Dec 2026 (Thu)",
       title: "Bamboo Grove → Tenryuji → Taisho HANANA → Togetsukyo → Randen → Kinkakuji → short Shimogamo",
       checkpoints: [
-        { id: "pa-d3-1", desc: "JR Sagano Line to Saga-Arashiyama, arriving around 08:25, then walk the bamboo grove. Enter Tenryuji's garden by the north gate on the bamboo side and leave by the main gate; admission 500 yen, opens 08:30; leave the temple by 10:20 to queue at HANANA. Togetsukyo Bridge comes after lunch", transportInfo: "JR Sagano Line; check actual times and fares", cost: "Tenryuji Garden 500 JPY", choiceNote: "Leave Tenryuji by 10:20", transit: [
+        { id: "pa-d3-1", desc: "Take the 07:44 JR Sagano Line train, reaching Saga-Arashiyama around 08:00, then walk the bamboo grove. Enter Tenryuji's garden by the north gate on the bamboo side and leave by the main gate; admission 500 yen, opens 08:30; leave the temple by 10:20 to queue at HANANA. Togetsukyo Bridge comes after lunch; in December the garden keeps normal hours, 08:30–17:00 (the 07:30 early opening ended on 30 Nov); Tenryuji's leaves were at their best on 24 Nov and are expected to start falling around 2 Dec, so this is the tail end (Weathernews)", transportInfo: "JR Sagano Line, 普通 Local", cost: "Tenryuji Garden 500 JPY", choiceNote: "Leave Tenryuji by 10:20", transit: [
           {},
-          { dir: "Toward 亀岡・園部 / Kameoka, Sonobe", board: "Platforms 32–33 (west side, allow walking time)" },
+          { dir: "Toward 亀岡・園部 / Kameoka, Sonobe", board: "Platforms 31–33 (west side, allow walking time)", tip: "Weekday 普通 Local trains leave at 07:34 / 07:44 / 07:55 (JR timetable, checked 1 Dec); don't board the 07:32 特急 Limited Express, which is all reserved seats" },
           {}
         ] },
         { id: "pa-d3-2", name: "Lunch at Taisho HANANA (sea bream rice)", desc: "Queue around 10:30 to get the first seating when it opens at 11:00. The sea bream set 鯛茶漬け御膳 is about 2,900–3,000 yen: eat the sashimi with sesame sauce, then pour tea over it as chazuke, rice refills available; open 11:00–16:30, last order 15:30, or until sold out, irregular closing days (restaurant website, checked 1 Dec); prices were revised from 1 Oct 2026 and the new price hasn't been checked, so the set may cost more; the queue is often about 1 hour (from reviews, checked 25 Nov); call to check it's open, 075-862-8771; if you miss the first seating and the wait is over about 60 minutes, switch to a place with a short queue on the main street; the map pin is approximate", transportInfo: "Walk from Tenryuji's main gate", cost: "Sea bream set approx. 2,900–3,000 JPY/person", choiceNote: "Queue around 10:30 · switch if the wait is over 60 min", transit: [
@@ -250,15 +250,15 @@ const PLAN_A_EN = {
           { line: "City Bus 204 or 205", dir: "The stop on the side heading to 金閣寺 (Kinkakuji)", tip: "Or walk, about 20 minutes" },
           {}
         ] },
-        { id: "pa-d3-6", time: "15:15–16:00 travel / 16:00–16:40 shrine", name: "Shimogamo Shrine / Tadasu no Mori (short visit)", desc: "Follows the Golden Pavilion because it's in the same northern area. A short look at the shrine and forest; free to worship 06:30–17:00, special viewing paid separately; skip it entirely if you leave Kinkakuji after 15:30; the forest is usually at its best early to mid December", transportInfo: "City Bus 205 from Kinkakuji-michi → Shimogamo-jinja-mae; times are estimates, check actual times and fares", cost: "Worship 0 JPY; special viewing paid separately", choiceNote: "An add-on you can skip · the shrine closes at 17:00", transit: [
+        { id: "pa-d3-6", time: "15:15–16:00 travel / 16:00–16:40 shrine", name: "Shimogamo Shrine / Tadasu no Mori (short visit)", desc: "Follows the Golden Pavilion because it's in the same northern area. A short look at the shrine and forest; free to worship 06:30–17:00, special viewing paid separately; skip it entirely if you leave Kinkakuji after 15:30; the forest is usually at its best early to mid December", transportInfo: "City Bus 205 from Kinkakuji-michi → Shimogamo-jinja-mae, every 7–8 minutes; ride time is an estimate", cost: "Worship 0 JPY; special viewing paid separately", choiceNote: "An add-on you can skip · the shrine closes at 17:00", transit: [
           {},
-          { dir: "Toward 北大路バスターミナル / Kitaoji BT", tip: "The bus stops at Kitaoji Bus Terminal on the way; stay on and watch the screen" },
+          { dir: "Toward 北大路バスターミナル 四条河原町 / Kitaoji BT, Shijo Kawaramachi", tip: "Every 7–8 minutes on weekdays, e.g. 15:16 / 15:23 / 15:31 (Kyoto City Bus timetable, checked 1 Dec); the bus stops at Kitaoji Bus Terminal on the way, stay on and watch the screen" },
           {}
         ] },
         { id: "pa-d3-5", name: "Chojiro Sushi at Kyoto Station", desc: "Quality conveyor-belt sushi in the Avanti mall on the Hachijo side; allow time to cross the station, then back to rest — Night 3. If the queue is long, switch to Kanazawa Maimon Sushi or another restaurant in Porta", transportInfo: "From Shimogamo walk to Demachiyanagi → Keihan to Tofukuji → JR Nara Line to Kyoto (Keihan doesn't reach Kyoto Station); or bus 4 / 205; check the actual route", cost: "Meals as spent", transit: [
           { from: "Shimogamo Shrine (south through Tadasu no Mori)" },
           { dir: "Toward 淀屋橋 / Yodoyabashi" },
-          { dir: "Toward 京都 / Kyoto", tip: "Alternative: City Bus 4 or 205 from Shimogamo-jinja-mae to Kyoto Station, 35–45 minutes" },
+          { dir: "Toward 京都 / Kyoto", tip: "Alternative: City Bus 4 or 205 from Shimogamo-jinja-mae to Kyoto Station, 35–45 minutes; the 205 toward 四条河原町・京都駅 runs every 7–8 minutes (checked 1 Dec)" },
           { from: "JR Kyoto (cross to the Hachijo side)" }
         ] }
       ]
