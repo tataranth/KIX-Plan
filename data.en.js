@@ -179,7 +179,7 @@ const PLAN_A_EN = {
       checkpoints: [
         { id: "pa-d2-1", time: "07:30–09:30 · incl. travel", name: "Kiyomizu-dera in the morning", desc: "Leave the hotel at 07:30, take City Bus 206 to the Gojozaka stop and walk uphill, reaching the temple around 08:10 and staying until 09:30, while it's still quiet and the leaves are at their best; opens 06:00, admission 500 yen; if you'd rather not climb the hill this early, take a taxi from the hotel to the temple; no evening illumination during the trip", transportInfo: "City Bus 206, then walk uphill; taxi extra if you choose it", transit: [
           { to: "Kyoto Station Bus Terminal 京都駅前" },
-          { dir: "Toward 東山通 北大路バスターミナル / Higashiyama-dori, Kitaoji BT", board: "Stop D2 (double-check the sign at the station)", tip: "Board at the back door, tap your IC card when leaving by the front door" },
+          { dir: "Toward 東山通 北大路バスターミナル / Higashiyama-dori, Kitaoji BT", board: "Stop D2 (checked 1 Dec)", tip: "Board at the back door, tap your IC card when leaving by the front door" },
           { to: "Kiyomizu-dera (walk up Gojozaka / Chawanzaka)" }
         ] },
         { id: "pa-d2-9", desc: "Asahido's main shop is open 09:30–18:00; stop for 15–25 minutes, then stroll Sannenzaka / Ninenzaka as the shops open, no need to hurry; leave Ninenzaka around 11:00", transportInfo: "Walk down from Kiyomizu, then on toward Yasaka Shrine", cost: "Shopping as spent", transit: [
@@ -190,7 +190,7 @@ const PLAN_A_EN = {
         ] },
         { id: "pa-d2-0", time: "12:30–14:00 · incl. travel", name: "Fushimi Inari Taisha (Senbon Torii → Okusha)", desc: "Keihan from Gion-Shijo to Fushimi-Inari, reaching the gate around 12:55. Walk Senbon Torii → Okusha, then further up as energy allows; turn back at 13:30, without going as far as Yotsutsuji; the afternoon crowd is thickest at the start of Senbon Torii and thins out past Okusha; free entry 24 hours; in light rain the stone steps are slippery, so only walk Senbon Torii to Okusha and back; if tired after lunch, skip it and take City Bus 206 from Higashiyama Yasui back to the hotel", transportInfo: "Keihan Gion-Shijo → Fushimi-Inari, then walk", choiceNote: "Turn back at 13:30 · skip if tired", transit: [
           { from: "Wabiya Korekido" },
-          { dir: "Toward 淀屋橋 / Yodoyabashi", tip: "Any train that stops at Fushimi-Inari works; a 普通 Local always stops" },
+          { dir: "Toward 淀屋橋 / Yodoyabashi", tip: "Take a 普通 Local or 準急 Semi-Express; 特急 Limited Express doesn't stop at Fushimi-Inari; it stops at Kiyomizu-Gojo · Shichijo · Tofukuji · Tobakaido, then Fushimi-Inari" },
           { to: "Fushimi Inari gate" }
         ] },
         { id: "pa-d2-5", name: "Back to the hotel for a nap", desc: "Take JR from Inari station, right by the shrine gate, 5 minutes to Kyoto; reach the hotel around 14:15 and rest before the evening; leave the hotel by 16:00", transportInfo: "JR Nara Line from Inari to Kyoto", transit: [

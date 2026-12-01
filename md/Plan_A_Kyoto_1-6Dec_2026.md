@@ -82,14 +82,14 @@
 
 ### Day 2 | พุธ 2 ธันวาคม — Kiyomizu ยามเช้า → ถนนเก่า → Fushimi Inari → พักที่โรงแรม → Eikando รอบค่ำ
 
-- **07:30–08:10:** ออกโรงแรม เดินไป Kyoto Station Bus Terminal ขึ้น **City Bus 206** (ป้าย D2 ตรวจป้ายที่สถานีอีกครั้ง) ไปป้าย **Gojozaka** ราว 15–20 นาที แล้วเดินขึ้นเนิน Gojozaka / Chawanzaka 10–15 นาที (ไม่อยากเดินขึ้นเนินแต่เช้าให้นั่งแท็กซี่จากโรงแรมถึงหน้าวัด)
+- **07:30–08:10:** ออกโรงแรม เดินไป Kyoto Station Bus Terminal ขึ้น **City Bus 206** ป้าย **D2** ไปป้าย **Gojozaka** ราว 15–20 นาที (ตรวจ 1 ธ.ค.; การปิดป้าย Gojozaka ช่วงใบไม้แดงจบไปแล้วเมื่อ 29 พ.ย. และปิดเฉพาะฝั่งขาลงใต้) แล้วเดินขึ้นเนิน Gojozaka / Chawanzaka 10–15 นาที (ไม่อยากเดินขึ้นเนินแต่เช้าให้นั่งแท็กซี่จากโรงแรมถึงหน้าวัด)
 - **08:10–09:30:** [Kiyomizu-dera](https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera) ช่วงที่คนยังน้อยและใบไม้แดงกำลังสวย งบเข้าชม 500 เยน วัดเปิดตั้งแต่ **06:00** ตาม [เว็บไซต์วัด](https://www.kiyomizudera.or.jp/en/location/); ไม่มีไฟประดับรอบค่ำช่วงทริป [ปฏิทินวัด](https://www.kiyomizudera.or.jp/event/)
 - **09:30–11:00:** แวะ [Asahido สาขาหลัก](https://www.asahido.co.jp/shops/) 15–25 นาที แล้วเดิน Sannenzaka / Ninenzaka ช่วงที่ร้านเริ่มเปิด ร้านหลักเปิด **09:30–18:00** (ตรวจ 21 ต.ค.)
 - **11:00–12:30:** มื้อกลางวัน [Wabiya Korekido สาขาหลัก Gion Hanamikoji (侘家古暦堂)](https://www.google.com/maps/search/?api=1&query=Wabiya+Korekido+Gion+Hanamikoji) โอยาโกะดงหม้อหิน (石焼親子丼) ตอกไข่ดิบเพิ่มที่โต๊ะ ปิดท้ายแบบดาชิชาซึเกะได้ เดินจาก Ninenzaka ผ่าน Yasaka Shrine ราว 15 นาที ถึงราว 11:15 รอร้านเปิด 11:30 จึงไม่ต้องจอง งบราว 2,300–2,900 เยน
   - ใช้แทน Hisago (ひさご) ที่[ปิดถาวรแล้ว](https://tabelog.com/en/kyoto/A2601/A260301/26001942/) (ตรวจ 30 พ.ย.)
   - กลางวันเปิด **11:30–14:30** หยุดวันอาทิตย์ ตาม[เว็บไซต์ร้าน](https://www.wabiya.com/) (ตรวจ 30 พ.ย.) โทร 075-532-3355 กลางวันจองทางโทรศัพท์ไม่ได้ ถ้าจอง[แพลนเข้าร้าน 12:00 ใน Ikyu](https://restaurant.ikyu.com/111322/plan12189785) ให้เดินถนนเก่านานขึ้นแล้วเลื่อน Inari ช้าลง 30 นาที
   - ถ้าคิวเกิน 30 นาทีให้เปลี่ยนเป็น [Gion Yorozuya (祇をん 萬屋)](https://rurubu.jp/andmore/spot/80026911) อุด้งต้นหอม เปิดราว 12:00 หยุดไม่แน่นอน โทร 075-551-3409
-- **12:30–12:55:** เดินไป **Keihan Gion-Shijo** 7–10 นาที นั่ง Keihan ไปทาง Yodoyabashi ลง **Fushimi-Inari** 8–10 นาที แล้วเดินถึงประตูศาลเจ้า 5 นาที
+- **12:30–12:55:** เดินไป **Keihan Gion-Shijo** 7–10 นาที นั่ง Keihan ไปทาง Yodoyabashi ลง **Fushimi-Inari** ราว 9 นาที ขึ้นขบวน 普通 Local หรือ 準急 ได้ แต่ 特急 ไม่จอด (ตรวจ 1 ธ.ค.) แล้วเดินถึงประตูศาลเจ้า 5 นาที
 - **12:55–14:00:** [Fushimi Inari Taisha](https://www.google.com/maps/search/?api=1&query=Fushimi+Inari+Taisha) เดิน Senbon Torii → Okusha แล้วเดินขึ้นต่อตามแรง เข้าฟรีตลอด 24 ชม.
   - **ถึง 13:30 ให้หันกลับ** ไม่ขึ้นถึง Yotsutsuji; ช่วงบ่ายคนแน่นที่สุดตรง Senbon Torii ช่วงต้น เดินเลย Okusha ขึ้นไปคนจะบางลง
   - ฝนตกเบา ๆ ให้เดินแค่ Senbon Torii ถึง Okusha; เหนื่อยหลังมื้อกลางวันให้งด Inari แล้วขึ้น City Bus 206 จากป้าย Higashiyama Yasui กลับโรงแรม
